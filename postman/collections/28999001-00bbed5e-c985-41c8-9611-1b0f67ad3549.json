@@ -46,7 +46,7 @@
 							"});\r",
 							"\r",
 							"pm.test(\"Response time is less than 1000ms\", function () {\r",
-							"    pm.expect(pm.response.responseTime).to.be.below(10000);\r",
+							"    pm.expect(pm.response.responseTime).to.be.below(1000);\r",
 							"});\r",
 							"\r",
 							"pm.test(\"Response body contains accessToken\", function () {\r",
