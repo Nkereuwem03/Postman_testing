@@ -1,4 +1,5 @@
 # BooksAPI Postman Testing
+[![Postman API Tests](https://github.com/Nkereuwem03/Postman_testing/actions/workflows/api-tests.yml/badge.svg)](https://github.com/Nkereuwem03/Postman_testing/actions/workflows/api-tests.yml)
 
 A Postman collection for automated functional API testing of the BooksAPI, covering API client registration, book retrieval, and order management.
 
