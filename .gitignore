@@ -7,3 +7,4 @@ node_modules/
 # Generated test reports
 reports/
 allure-results/allure-results/
+allure-results/
