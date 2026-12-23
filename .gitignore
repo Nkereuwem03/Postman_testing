@@ -1,0 +1,8 @@
+# Local Postman environments
+*.local.postman_environment.json
+
+# Node.js dependencies
+node_modules/
+
+# Generated test reports
+reports/
